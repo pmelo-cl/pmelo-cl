@@ -22,7 +22,7 @@ Soy un apasionado de la eficiencia en el **Back-end** y el desarrollo de interfa
 ---
 
 ### 42 Cursus - Common Core Progress
-[![pmelo-cl's 42 stats](https://badge.mediaplus.ma/black/pmelo-cl?1337Badge=off&42Network=off&UM6P=off)](https://github.com/oakoudad/badge42)
+[![pmelo-cl's 42 stats](https://badge.mediaplus.ma/black/pmelo-cl?1337Badge=on&42Network=off&UM6P=off)](https://github.com/oakoudad/badge42)
 
 | Milestone | Proyecto | Estatus | Puntuación |
 | :--- | :--- | :---: | :---: |
