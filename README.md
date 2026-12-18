@@ -2,7 +2,7 @@
 
 # Hola, soy Pau
 
-**Desarrollador junior · Backend y sistemas · Estudiante de Ingeniería Informática**
+**Desarrollador · Backend y sistemas · Estudiante de Ingeniería Informática**
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pau.mc.val@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pau-mel%C3%B3-climent-b6b42b254)
